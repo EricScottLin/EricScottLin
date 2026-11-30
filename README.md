@@ -1,12 +1,3 @@
-<!-- 贡献贪吃蛇 · 由 Actions 推到 output 分支 -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EricScottLin/EricScottLin/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EricScottLin/EricScottLin/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/EricScottLin/EricScottLin/output/github-snake.svg" />
-  </picture>
-</p>
-
 <!-- Banner -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B5876,100:4E4376&height=180&section=header&text=Eric%20Lin&fontSize=44&fontColor=ffffff&desc=A%20newbie%20who%20never%20stops%20learning.&descAlignY=72&descSize=16" alt="Eric Lin" />
@@ -18,6 +9,15 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=70A5FD&center=true&vCenter=true&width=620&lines=Python+%7C+NoneBot2+%7C+Data+Visualization;Software+Design+%E2%80%A2+Big+Data;AI+%E2%80%A2+Vibe+Coding" />
     <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2B5876&center=true&vCenter=true&width=620&lines=Python+%7C+NoneBot2+%7C+Data+Visualization;Software+Design+%E2%80%A2+Big+Data;AI+%E2%80%A2+Vibe+Coding" />
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=70A5FD&center=true&vCenter=true&width=620&lines=Python+%7C+NoneBot2+%7C+Data+Visualization;Software+Design+%E2%80%A2+Big+Data;AI+%E2%80%A2+Vibe+Coding" alt="Python / NoneBot2 / Data Visualization / Big Data / AI" />
+  </picture>
+</p>
+
+<!-- 贡献贪吃蛇 · 由 Actions 推到 output 分支 -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EricScottLin/EricScottLin/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EricScottLin/EricScottLin/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/EricScottLin/EricScottLin/output/github-snake.svg" />
   </picture>
 </p>
 
