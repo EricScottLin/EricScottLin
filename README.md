@@ -38,9 +38,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5&locale=cn" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_latte&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5&locale=cn" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5&locale=cn" alt="Top languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=normal&theme=catppuccin_mocha&hide_border=true&langs_count=5&size_weight=0.5&count_weight=0.5&locale=cn&card_width=814" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=normal&theme=catppuccin_latte&hide_border=true&langs_count=5&size_weight=0.5&count_weight=0.5&locale=cn&card_width=814" />
+    <img width="814" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=normal&theme=catppuccin_mocha&hide_border=true&langs_count=5&size_weight=0.5&count_weight=0.5&locale=cn&card_width=814" alt="Most used languages" />
   </picture>
 </p>
 
