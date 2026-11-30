@@ -1,9 +1,18 @@
+<!-- 贡献贪吃蛇 · 由 Actions 推到 output 分支 -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EricScottLin/EricScottLin/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EricScottLin/EricScottLin/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/EricScottLin/EricScottLin/output/github-snake.svg" />
+  </picture>
+</p>
+
 <!-- Banner -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B5876,100:4E4376&height=180&section=header&text=Eric%20Lin&fontSize=44&fontColor=ffffff&desc=A%20newbie%20who%20never%20stops%20learning.&descAlignY=72&descSize=16" alt="Eric Lin" />
 </p>
 
-<!-- Typing (dark / light) -->
+<!-- Typing -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=70A5FD&center=true&vCenter=true&width=620&lines=Python+%7C+NoneBot2+%7C+Data+Visualization;Software+Design+%E2%80%A2+Big+Data;AI+%E2%80%A2+Vibe+Coding" />
@@ -12,16 +21,28 @@
   </picture>
 </p>
 
-## 👋 关于我 · About Me
+## 📊 数据 · GitHub Stats
 
-- 🔭 **在折腾 · Building** — NoneBot2 的 QQ 机器人插件；最近在给 [DeepSeek Harness](https://github.com/EricScottLin/dsh-plugin-repeat-tool-guard) 写插件
-- 🎓 **专业 · Major** — 软件设计（大数据方向）· Software Design, Big Data track
-- 🧭 **关注 · Focus** — Python 后端 / 数据可视化
-- 🌱 **在学 · Learning** — AI 辅助开发 / Vibe Coding
-- 📍 **坐标 · Based in** — China
-- 🕰️ **Since** — 2018 年起就在 GitHub 上潜水了
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=EricScottLin&show_icons=true&theme=catppuccin_mocha&hide_border=true&locale=cn&rank_icon=github&include_all_commits=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=EricScottLin&show_icons=true&theme=catppuccin_latte&hide_border=true&locale=cn&rank_icon=github&include_all_commits=true" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=EricScottLin&show_icons=true&theme=catppuccin_mocha&hide_border=true&locale=cn&rank_icon=github&include_all_commits=true" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=EricScottLin&theme=catppuccin_mocha&hide_border=true&locale=zh_Hans" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=EricScottLin&theme=catppuccin_latte&hide_border=true&locale=zh_Hans" />
+    <img height="165" src="https://streak-stats.demolab.com?user=EricScottLin&theme=catppuccin_mocha&hide_border=true&locale=zh_Hans" alt="Contribution streak" />
+  </picture>
+</p>
 
-> 一个一直在学的新手。
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5&locale=cn" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_latte&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5&locale=cn" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5&locale=cn" alt="Top languages" />
+  </picture>
+</p>
 
 ## 🧰 技术栈 · Tech Stack
 
@@ -35,28 +56,16 @@
   <img src="https://img.shields.io/badge/DeepSeek%20Harness-plugin%20dev-4E4376?style=flat-square" alt="DeepSeek Harness plugin dev" />
 </p>
 
-## 📊 数据 · GitHub Stats
+## 👋 关于我 · About Me
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=EricScottLin&show_icons=true&theme=catppuccin_mocha&hide_border=true&locale=cn&rank_icon=github&include_all_commits=true&height=165" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=EricScottLin&show_icons=true&theme=catppuccin_latte&hide_border=true&locale=cn&rank_icon=github&include_all_commits=true&height=165" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=EricScottLin&show_icons=true&theme=catppuccin_mocha&hide_border=true&locale=cn&rank_icon=github&include_all_commits=true&height=165" alt="GitHub stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=EricScottLin&theme=catppuccin_mocha&hide_border=true&locale=zh_Hans" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=EricScottLin&theme=catppuccin_latte&hide_border=true&locale=zh_Hans" />
-    <img height="165" src="https://streak-stats.demolab.com?user=EricScottLin&theme=catppuccin_mocha&hide_border=true&locale=zh_Hans" alt="Contribution streak" />
-  </picture>
-</p>
+- 🔭 **在折腾 · Building** — NoneBot2 的 QQ 机器人插件；最近在给 [DeepSeek Harness](https://github.com/EricScottLin/dsh-plugin-repeat-tool-guard) 写插件
+- 🎓 **专业 · Major** — 软件设计（大数据方向）· Software Design, Big Data track
+- 🧭 **关注 · Focus** — Python 后端 / 数据可视化
+- 🌱 **在学 · Learning** — AI 辅助开发 / Vibe Coding
+- 📍 **坐标 · Based in** — China
+- 🕰️ **Since** — 2018 年起就在 GitHub 上潜水了
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5&locale=cn&height=165" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_latte&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5&locale=cn&height=165" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5&locale=cn&height=165" alt="Top languages" />
-  </picture>
-</p>
+> 一个一直在学的新手。
 
 ## 🚀 精选 · Featured Projects
 
@@ -82,16 +91,6 @@
       <img width="32%" src="https://github-readme-stats.vercel.app/api/pin/?username=EricScottLin&repo=dsh-plugin-repeat-tool-guard&theme=catppuccin_mocha&hide_border=true&description_lines_count=2" alt="dsh-plugin-repeat-tool-guard" />
     </picture>
   </a>
-</p>
-
-## 🐍 贡献 · Contributions
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EricScottLin/EricScottLin/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EricScottLin/EricScottLin/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/EricScottLin/EricScottLin/output/github-snake.svg" />
-  </picture>
 </p>
 
 ---
