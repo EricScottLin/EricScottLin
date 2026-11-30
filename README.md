@@ -38,14 +38,14 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=6&size_weight=0.5&count_weight=0.5&locale=cn&card_width=398" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_latte&hide_border=true&langs_count=6&size_weight=0.5&count_weight=0.5&locale=cn&card_width=398" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=6&size_weight=0.5&count_weight=0.5&locale=cn&card_width=398" alt="Most used languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=6&size_weight=0.5&count_weight=0.5&locale=cn&card_width=315" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_latte&hide_border=true&langs_count=6&size_weight=0.5&count_weight=0.5&locale=cn&card_width=315" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=6&size_weight=0.5&count_weight=0.5&locale=cn&card_width=315" alt="Most used languages" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/mrericlin?site=cn&theme=dark&font=baloo&animation=false" />
-    <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/mrericlin?site=cn&theme=light&font=baloo&animation=false" />
-    <img width="412" src="https://leetcard.jacoblin.cool/mrericlin?site=cn&theme=dark&font=baloo&animation=false" alt="LeetCode stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/wakatime?username=f89288c0-ff21-456d-b8a9-40f0fae4de18&layout=compact&theme=catppuccin_mocha&langs_count=6&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/wakatime?username=f89288c0-ff21-456d-b8a9-40f0fae4de18&layout=compact&theme=catppuccin_latte&langs_count=6&hide_border=true" />
+    <img width="495" src="https://github-readme-stats.vercel.app/api/wakatime?username=f89288c0-ff21-456d-b8a9-40f0fae4de18&layout=compact&theme=catppuccin_mocha&langs_count=6&hide_border=true" alt="WakaTime" />
   </picture>
 </p>
 
@@ -97,6 +97,11 @@
     </picture>
   </a>
 </p>
+
+## 📝 技术输出 · Writing
+
+- [从学习者到布道者：深度体验昇腾开发者计划 2025 的进阶之路](https://juejin.cn/post/7521610817772994606)
+- [CANN 训练营第一季：ResNet50 图片分类应用实战](https://juejin.cn/post/7235609253058068535)
 
 ---
 
