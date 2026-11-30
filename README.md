@@ -56,7 +56,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nonebot.dev"><img src="https://img.shields.io/badge/NoneBot2-2.x-8B89CC?style=flat-square" alt="NoneBot2" /></a>
+  <a href="https://github.com/EricScottLin/nonebot-plugin-djmax"><img src="https://img.shields.io/badge/NoneBot2-plugin%20dev-8B89CC?style=flat-square" alt="NoneBot2" /></a>
   <a href="https://spark.apache.org"><img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark" /></a>
   <a href="https://github.com/EricScottLin/dsh-plugin-repeat-tool-guard"><img src="https://img.shields.io/badge/DeepSeek%20Harness-plugin%20dev-4E4376?style=flat-square" alt="DeepSeek Harness plugin dev" /></a>
 </p>
@@ -98,7 +98,7 @@
 
 ## 📝 技术输出 · Writing
 
-- [从学习者到布道者：深度体验昇腾开发者计划 2025 的进阶之路](https://juejin.cn/post/7521610817772994606)
+- [【2023·CANN训练营第一季】TIK C++ 算子执行的不同模式](https://www.hiascend.com/developer/blog/details/0203119503450058065)
 - [CANN 训练营第一季：ResNet50 图片分类应用实战](https://juejin.cn/post/7235609253058068535)
 
 ---
