@@ -1,7 +1,9 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B5876,100:4E4376&height=180&section=header&text=Eric%20Lin&fontSize=44&fontColor=ffffff&desc=A%20newbie%20who%20never%20stops%20learning.&descAlignY=58&descSize=16" alt="Eric Lin" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B5876,100:4E4376&height=180&section=header&text=Eric%20Lin&fontSize=44&fontColor=ffffff&fontAlignY=40" alt="Eric Lin" />
 </p>
+
+<p align="center"><sub>A newbie who never stops learning.</sub></p>
 
 <!-- Typing -->
 <p align="center">
