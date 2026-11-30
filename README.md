@@ -1,64 +1,64 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B5876,100:4E4376&height=180&section=header&text=Eric%20Lin&fontSize=44&fontColor=ffffff&desc=A%20newbie%20who%20never%20stops%20learning.&descAlignY=72&descSize=16" alt="Eric Lin" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B5876,100:4E4376&height=180&section=header&text=Eric%20Lin&fontSize=44&fontColor=ffffff&desc=A%20newbie%20who%20never%20stops%20learning.&descAlignY=58&descSize=16" alt="Eric Lin" />
 </p>
 
 <!-- Typing -->
 <p align="center">
-  <picture>
+  <a href="https://github.com/EricScottLin"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=70A5FD&center=true&vCenter=true&width=620&lines=Python+%7C+NoneBot2+%7C+Data+Visualization;Software+Design+%E2%80%A2+Big+Data;AI+%E2%80%A2+Vibe+Coding" />
     <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2B5876&center=true&vCenter=true&width=620&lines=Python+%7C+NoneBot2+%7C+Data+Visualization;Software+Design+%E2%80%A2+Big+Data;AI+%E2%80%A2+Vibe+Coding" />
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=70A5FD&center=true&vCenter=true&width=620&lines=Python+%7C+NoneBot2+%7C+Data+Visualization;Software+Design+%E2%80%A2+Big+Data;AI+%E2%80%A2+Vibe+Coding" alt="Python / NoneBot2 / Data Visualization / Big Data / AI" />
-  </picture>
+  </picture></a>
 </p>
 
 <!-- 贡献贪吃蛇 · 由 Actions 推到 output 分支 -->
 <p align="center">
-  <picture>
+  <a href="https://github.com/EricScottLin"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EricScottLin/EricScottLin/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EricScottLin/EricScottLin/output/github-snake.svg" />
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/EricScottLin/EricScottLin/output/github-snake.svg" />
-  </picture>
+  </picture></a>
 </p>
 
 ## 📊 数据 · GitHub Stats
 
 <p align="center">
-  <picture>
+  <a href="https://github.com/EricScottLin"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=EricScottLin&show_icons=true&theme=catppuccin_mocha&hide_border=true&locale=cn&rank_icon=github&include_all_commits=true" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=EricScottLin&show_icons=true&theme=catppuccin_latte&hide_border=true&locale=cn&rank_icon=github&include_all_commits=true" />
     <img height="165" src="https://github-readme-stats.vercel.app/api?username=EricScottLin&show_icons=true&theme=catppuccin_mocha&hide_border=true&locale=cn&rank_icon=github&include_all_commits=true" alt="GitHub stats" />
-  </picture>
-  <picture>
+  </picture></a>
+  <a href="https://github.com/EricScottLin"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=EricScottLin&theme=catppuccin_mocha&hide_border=true&locale=zh_Hans" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=EricScottLin&theme=catppuccin_latte&hide_border=true&locale=zh_Hans" />
     <img height="165" src="https://streak-stats.demolab.com?user=EricScottLin&theme=catppuccin_mocha&hide_border=true&locale=zh_Hans" alt="Contribution streak" />
-  </picture>
+  </picture></a>
 </p>
 
 <p align="center">
-  <picture>
+  <a href="https://github.com/EricScottLin?tab=repositories"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=6&size_weight=0.5&count_weight=0.5&locale=cn&card_width=315" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_latte&hide_border=true&langs_count=6&size_weight=0.5&count_weight=0.5&locale=cn&card_width=315" />
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=6&size_weight=0.5&count_weight=0.5&locale=cn&card_width=315" alt="Most used languages" />
-  </picture>
-  <picture>
+  </picture></a>
+  <a href="https://wakatime.com/@f89288c0-ff21-456d-b8a9-40f0fae4de18"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/wakatime?username=f89288c0-ff21-456d-b8a9-40f0fae4de18&layout=compact&theme=catppuccin_mocha&langs_count=6&hide_border=true" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/wakatime?username=f89288c0-ff21-456d-b8a9-40f0fae4de18&layout=compact&theme=catppuccin_latte&langs_count=6&hide_border=true" />
     <img width="495" src="https://github-readme-stats.vercel.app/api/wakatime?username=f89288c0-ff21-456d-b8a9-40f0fae4de18&layout=compact&theme=catppuccin_mocha&langs_count=6&hide_border=true" alt="WakaTime" />
-  </picture>
+  </picture></a>
 </p>
 
 ## 🧰 技术栈 · Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,js,html,css,bash,git,github,linux,docker,vscode&perline=11&theme=dark" alt="Python, Java, JS, HTML, CSS, Bash, Git, GitHub, Linux, Docker, VS Code" />
+  <a href="https://github.com/EricScottLin?tab=repositories"><img src="https://skillicons.dev/icons?i=py,java,js,html,css,bash,git,github,linux,docker,vscode&perline=11&theme=dark" alt="Python, Java, JS, HTML, CSS, Bash, Git, GitHub, Linux, Docker, VS Code" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NoneBot2-2.x-8B89CC?style=flat-square" alt="NoneBot2" />
-  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark" />
-  <img src="https://img.shields.io/badge/DeepSeek%20Harness-plugin%20dev-4E4376?style=flat-square" alt="DeepSeek Harness plugin dev" />
+  <a href="https://nonebot.dev"><img src="https://img.shields.io/badge/NoneBot2-2.x-8B89CC?style=flat-square" alt="NoneBot2" /></a>
+  <a href="https://spark.apache.org"><img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark" /></a>
+  <a href="https://github.com/EricScottLin/dsh-plugin-repeat-tool-guard"><img src="https://img.shields.io/badge/DeepSeek%20Harness-plugin%20dev-4E4376?style=flat-square" alt="DeepSeek Harness plugin dev" /></a>
 </p>
 
 ## 👋 关于我 · About Me
@@ -69,8 +69,6 @@
 - 🌱 **在学 · Learning** — AI 辅助开发 / Vibe Coding
 - 📍 **坐标 · Based in** — China
 - 🕰️ **Since** — 2018 年起就在 GitHub 上潜水了
-
-> 一个一直在学的新手。
 
 ## 🚀 精选 · Featured Projects
 
@@ -108,7 +106,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=EricScottLin&style=flat-square&color=2B5876&label=PROFILE+VIEWS" alt="Profile views" />
   &nbsp;
-  <img src="https://img.shields.io/github/followers/EricScottLin?style=flat-square&color=2B5876&label=FOLLOWERS" alt="Followers" />
+  <a href="https://github.com/EricScottLin?tab=followers"><img src="https://img.shields.io/github/followers/EricScottLin?style=flat-square&color=2B5876&label=FOLLOWERS" alt="Followers" /></a>
 </p>
 
 <p align="center"><sub>把重复的事交给脚本。</sub></p>
