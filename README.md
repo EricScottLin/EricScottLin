@@ -27,9 +27,9 @@
 
 <p align="center">
   <a href="https://github.com/EricScottLin"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=EricScottLin&show_icons=true&theme=catppuccin_mocha&hide_border=true&locale=cn&rank_icon=github&include_all_commits=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=EricScottLin&show_icons=true&theme=catppuccin_latte&hide_border=true&locale=cn&rank_icon=github&include_all_commits=true" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=EricScottLin&show_icons=true&theme=catppuccin_mocha&hide_border=true&locale=cn&rank_icon=github&include_all_commits=true" alt="GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-inky-ten-42.vercel.app/api?username=EricScottLin&show_icons=true&theme=catppuccin_mocha&hide_border=true&locale=cn&rank_icon=github&include_all_commits=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-inky-ten-42.vercel.app/api?username=EricScottLin&show_icons=true&theme=catppuccin_latte&hide_border=true&locale=cn&rank_icon=github&include_all_commits=true" />
+    <img height="165" src="https://github-readme-stats-inky-ten-42.vercel.app/api?username=EricScottLin&show_icons=true&theme=catppuccin_mocha&hide_border=true&locale=cn&rank_icon=github&include_all_commits=true" alt="GitHub stats" />
   </picture></a>
   <a href="https://github.com/EricScottLin"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=EricScottLin&theme=catppuccin_mocha&hide_border=true&locale=zh_Hans" />
@@ -40,14 +40,14 @@
 
 <p align="center">
   <a href="https://github.com/EricScottLin?tab=repositories"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=6&size_weight=0.5&count_weight=0.5&locale=cn&card_width=315" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_latte&hide_border=true&langs_count=6&size_weight=0.5&count_weight=0.5&locale=cn&card_width=315" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=6&size_weight=0.5&count_weight=0.5&locale=cn&card_width=315" alt="Most used languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-inky-ten-42.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=6&size_weight=0.5&count_weight=0.5&locale=cn&card_width=315" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-inky-ten-42.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_latte&hide_border=true&langs_count=6&size_weight=0.5&count_weight=0.5&locale=cn&card_width=315" />
+    <img src="https://github-readme-stats-inky-ten-42.vercel.app/api/top-langs/?username=EricScottLin&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=6&size_weight=0.5&count_weight=0.5&locale=cn&card_width=315" alt="Most used languages" />
   </picture></a>
   <a href="https://wakatime.com/@f89288c0-ff21-456d-b8a9-40f0fae4de18"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/wakatime?username=f89288c0-ff21-456d-b8a9-40f0fae4de18&layout=compact&theme=catppuccin_mocha&langs_count=6&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/wakatime?username=f89288c0-ff21-456d-b8a9-40f0fae4de18&layout=compact&theme=catppuccin_latte&langs_count=6&hide_border=true" />
-    <img width="495" src="https://github-readme-stats.vercel.app/api/wakatime?username=f89288c0-ff21-456d-b8a9-40f0fae4de18&layout=compact&theme=catppuccin_mocha&langs_count=6&hide_border=true" alt="WakaTime" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-inky-ten-42.vercel.app/api/wakatime?username=f89288c0-ff21-456d-b8a9-40f0fae4de18&layout=compact&theme=catppuccin_mocha&langs_count=6&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-inky-ten-42.vercel.app/api/wakatime?username=f89288c0-ff21-456d-b8a9-40f0fae4de18&layout=compact&theme=catppuccin_latte&langs_count=6&hide_border=true" />
+    <img width="495" src="https://github-readme-stats-inky-ten-42.vercel.app/api/wakatime?username=f89288c0-ff21-456d-b8a9-40f0fae4de18&layout=compact&theme=catppuccin_mocha&langs_count=6&hide_border=true" alt="WakaTime" />
   </picture></a>
 </p>
 
@@ -77,23 +77,23 @@
 <p align="center">
   <a href="https://github.com/EricScottLin/VisualizationJobs">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=EricScottLin&repo=VisualizationJobs&theme=catppuccin_mocha&hide_border=true&description_lines_count=2" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=EricScottLin&repo=VisualizationJobs&theme=catppuccin_latte&hide_border=true&description_lines_count=2" />
-      <img width="32%" src="https://github-readme-stats.vercel.app/api/pin/?username=EricScottLin&repo=VisualizationJobs&theme=catppuccin_mocha&hide_border=true&description_lines_count=2" alt="VisualizationJobs" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-inky-ten-42.vercel.app/api/pin/?username=EricScottLin&repo=VisualizationJobs&theme=catppuccin_mocha&hide_border=true&description_lines_count=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-inky-ten-42.vercel.app/api/pin/?username=EricScottLin&repo=VisualizationJobs&theme=catppuccin_latte&hide_border=true&description_lines_count=2" />
+      <img width="32%" src="https://github-readme-stats-inky-ten-42.vercel.app/api/pin/?username=EricScottLin&repo=VisualizationJobs&theme=catppuccin_mocha&hide_border=true&description_lines_count=2" alt="VisualizationJobs" />
     </picture>
   </a>
   <a href="https://github.com/EricScottLin/nonebot-plugin-djmax">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=EricScottLin&repo=nonebot-plugin-djmax&theme=catppuccin_mocha&hide_border=true&description_lines_count=2" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=EricScottLin&repo=nonebot-plugin-djmax&theme=catppuccin_latte&hide_border=true&description_lines_count=2" />
-      <img width="32%" src="https://github-readme-stats.vercel.app/api/pin/?username=EricScottLin&repo=nonebot-plugin-djmax&theme=catppuccin_mocha&hide_border=true&description_lines_count=2" alt="nonebot-plugin-djmax" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-inky-ten-42.vercel.app/api/pin/?username=EricScottLin&repo=nonebot-plugin-djmax&theme=catppuccin_mocha&hide_border=true&description_lines_count=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-inky-ten-42.vercel.app/api/pin/?username=EricScottLin&repo=nonebot-plugin-djmax&theme=catppuccin_latte&hide_border=true&description_lines_count=2" />
+      <img width="32%" src="https://github-readme-stats-inky-ten-42.vercel.app/api/pin/?username=EricScottLin&repo=nonebot-plugin-djmax&theme=catppuccin_mocha&hide_border=true&description_lines_count=2" alt="nonebot-plugin-djmax" />
     </picture>
   </a>
   <a href="https://github.com/EricScottLin/dsh-plugin-repeat-tool-guard">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=EricScottLin&repo=dsh-plugin-repeat-tool-guard&theme=catppuccin_mocha&hide_border=true&description_lines_count=2" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=EricScottLin&repo=dsh-plugin-repeat-tool-guard&theme=catppuccin_latte&hide_border=true&description_lines_count=2" />
-      <img width="32%" src="https://github-readme-stats.vercel.app/api/pin/?username=EricScottLin&repo=dsh-plugin-repeat-tool-guard&theme=catppuccin_mocha&hide_border=true&description_lines_count=2" alt="dsh-plugin-repeat-tool-guard" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-inky-ten-42.vercel.app/api/pin/?username=EricScottLin&repo=dsh-plugin-repeat-tool-guard&theme=catppuccin_mocha&hide_border=true&description_lines_count=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-inky-ten-42.vercel.app/api/pin/?username=EricScottLin&repo=dsh-plugin-repeat-tool-guard&theme=catppuccin_latte&hide_border=true&description_lines_count=2" />
+      <img width="32%" src="https://github-readme-stats-inky-ten-42.vercel.app/api/pin/?username=EricScottLin&repo=dsh-plugin-repeat-tool-guard&theme=catppuccin_mocha&hide_border=true&description_lines_count=2" alt="dsh-plugin-repeat-tool-guard" />
     </picture>
   </a>
 </p>
